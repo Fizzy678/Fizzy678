@@ -1,16 +1,27 @@
-## Hi there 👋
+˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—
 
-<!--
-**Fizzy678/Fizzy678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align=“center”>
 
-Here are some ideas to get you started:
+~♡• 𝑅𝑜𝒹𝓎
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+~♡• 𝐿𝑒𝓈𝒷𝒾𝒶𝓃
+
+~♡• 𝑅𝑜𝒹𝓎/𝓏𝑒 𝓀𝒾𝓃𝓃𝒾𝑒
+
+~♡• https://rody670.straw.page
+
+˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—
+
+~♡• 𝐵𝒶𝓈𝒾𝒸 𝒟𝓃𝒾 !!
+
+~♡• 𝒫𝓁𝑒𝒶𝓈𝑒 𝒾𝓃𝓉 ! 𝐼𝓂 𝓂𝑜𝓈𝓉𝓁𝓎 𝓈𝒾𝓉𝓉𝒾𝓃𝑔 𝓌/ 𝓂𝓎 𝒻𝓇𝒾𝑒𝓃𝒹𝓈 𝑜𝓇 𝓂𝓎 𝑔𝒾𝓇𝓁𝒻𝓇𝒾𝑒𝓃𝒹 𝒾𝓂 𝓃𝒾𝒸𝑒 𝐼 𝓅𝓇𝑜𝓂𝒾𝓈𝑒
+
+~♡• 𝓂𝑜𝓈𝓉𝓁𝓎 𝒶𝓈 𝓂𝓎 𝓇𝑜𝒹𝓎 𝓈𝓀𝒾𝓃 !
+
+~♡• 𝒾𝒻 𝒾𝓂 𝒷𝓎 𝓂𝓎𝓈𝑒𝓁𝒻 𝒾𝓂 𝓅𝓇𝑜𝒷𝒶𝒷𝓁𝓎 𝑜𝒻𝒻𝓉𝒶𝒷 𝒶 𝓁𝑜𝓉..
+
+˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—
+
+<img width="1242" height="1236" alt="IMG_0409" src="https://github.com/user-attachments/assets/b4906253-c2f6-406e-b13f-b05551440967" />
+
+˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—˙ . ꒷ 🍰 . 𖦹˙—
